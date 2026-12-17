@@ -6,7 +6,7 @@ const settings = {
   botName: "DanielMD",
   botOwner: 'Danny', // Your name
   ownerNumber: '2348168762290', //Set your number here without + symbol, just add country code & number without any space
-  giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
+  giphyApiKey: process.env.GIPHY_API_KEY || "",
   commandMode: "public",
   prefix: '.',
   theme: 'dark',
